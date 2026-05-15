@@ -1,4 +1,4 @@
-# 📄 RAG PDF Assistant
+# 📄 Privacy-Focused RAG Assistant
 
 This project is a **local Retrieval-Augmented Generation (RAG) system** that allows users to ask questions about a PDF and get answers using a local LLM.
 
